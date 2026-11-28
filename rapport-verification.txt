@@ -1,0 +1,33 @@
+===== IDENTITE GIT =====
+Sihem Barghouda
+sihembarghouda93@gmail.com
+===== HISTORIQUE DES COMMITS =====
+* 54014ee Ajout de l'historique des commandes du TP
+* 49ec994 Revert "Amelioration du script de sauvegarde"
+* c62bbf0 Amelioration du script de sauvegarde
+* 472eb95 Ajout du fichier gitignore
+* 84846df Ajout de la configuration DNS
+* e335212 Initialisation des configurations réseau
+===== FICHIERS DU PROJET =====
+./configs/router.conf
+./.env
+./.gitignore
+./temp.tmp
+./historique-commandes.txt
+./scripts/backup.sh
+./rapport-verification.txt
+./test.log
+===== FICHIER GITIGNORE =====
+*.log
+*.tmp
+.env
+__pycache__/
+===== ETAT DU DEPOT =====
+Sur la branche master
+Fichiers non suivis:
+  (utilisez "git add <fichier>..." pour inclure dans ce qui sera validé)
+	rapport-verification.txt
+
+aucune modification ajoutée à la validation mais des fichiers non suivis sont présents (utilisez "git add" pour les suivre)
+===== NOMBRE DE COMMITS =====
+6
