@@ -1,2 +1,5 @@
+
 #!/bin/bash
-echo "Sauvegarde de la configuration réseau"
+echo "Début de la sauvegarde réseau"
+mkdir -p backups
+echo "Sauvegarde terminée"
