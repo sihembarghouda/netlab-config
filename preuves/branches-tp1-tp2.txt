@@ -1,0 +1,14 @@
+  feature/backup                     dc7e223 feat(backup): ajout des notes de sauvegarde
+  feature/dns-backup                 67eb008 Ajout de la configuration DNS backup
+  feature/dns-primary                31eb0ee Modification DNS vers Quad9
+  feature/firewall                   3779824 Ajout des règles firewall
+  feature/ospf                       a521f0b Ajout de la configuration OSPF
+  feature/vlan-guest                 17966d0 Ajout de la configuration VLAN Guest
+* main                               7e2f216 [origin/main] feat(backup): ajout des notes de sauvegarde
+  remotes/origin/feature/backup      dc7e223 feat(backup): ajout des notes de sauvegarde
+  remotes/origin/feature/dns-backup  67eb008 Ajout de la configuration DNS backup
+  remotes/origin/feature/dns-primary 31eb0ee Modification DNS vers Quad9
+  remotes/origin/feature/firewall    3779824 Ajout des règles firewall
+  remotes/origin/feature/ospf        a521f0b Ajout de la configuration OSPF
+  remotes/origin/feature/vlan-guest  17966d0 Ajout de la configuration VLAN Guest
+  remotes/origin/main                7e2f216 feat(backup): ajout des notes de sauvegarde

@@ -1,0 +1,25 @@
+* 7e2f216 (HEAD -> main, tag: v1.0.0, origin/main) feat(backup): ajout des notes de sauvegarde
+| * dc7e223 (origin/feature/backup, feature/backup) feat(backup): ajout des notes de sauvegarde
+|/  
+* 7668f84 Restore router configuration changes
+* a521f0b (origin/feature/ospf, feature/ospf) Ajout de la configuration OSPF
+* 57b9aa3 Ajout de la configuration VLAN Admin
+* d9aabc8 Ajout de la configuration NTP
+*   38762f7 Resolution du conflit DNS
+|\  
+| * 31eb0ee (origin/feature/dns-primary, feature/dns-primary) Modification DNS vers Quad9
+* | e708e16 Modification DNS vers Cloudflare
+|/  
+*   c819764 Merge branch 'feature/firewall'
+|\  
+| * 3779824 (origin/feature/firewall, feature/firewall) Ajout des règles firewall
+* | 67eb008 (origin/feature/dns-backup, feature/dns-backup) Ajout de la configuration DNS backup
+|/  
+* 17966d0 (origin/feature/vlan-guest, feature/vlan-guest) Ajout de la configuration VLAN Guest
+* b9deb23 Ajout du rapport de verification du TP
+* 54014ee Ajout de l'historique des commandes du TP
+* 49ec994 Revert "Amelioration du script de sauvegarde"
+* c62bbf0 Amelioration du script de sauvegarde
+* 472eb95 Ajout du fichier gitignore
+* 84846df Ajout de la configuration DNS
+* e335212 Initialisation des configurations réseau
