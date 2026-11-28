@@ -1,0 +1,11 @@
+CONTRIBUTION AU TP3 - GITHUB DISTANT
+
+Auteur : Partenaire TP
+
+Cette contribution simule le travail d'un deuxième utilisateur Git.
+
+Objectifs :
+- Tester la synchronisation avec GitHub.
+- Tester la commande git push.
+- Tester la commande git fetch.
+- Tester la commande git pull.
