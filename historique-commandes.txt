@@ -1,0 +1,134 @@
+    1  cd ~/mini-projet-reverse-proxy
+    2  ls -la
+    3  git --version
+    4  nano .gitignore
+    5  git init
+    6  git config --global user.name "Sihem Barghouda"
+    7  git config --global user.email "sihembarghouda93@gmail.com"
+    8  git status
+    9  git add .
+   10  git status
+   11  git commit -m "Initial commit: Dockerized Nginx reverse proxy"
+   12  git branch -M main
+   13  git remote add origin https://github.com/sihembarghouda/mini-projet-reverse-proxy.git
+   14  git push -u origin main
+   15  [200~cd ~/mini-projet-reverse-proxy
+   16  cp nginx/nginx-round-robin-https.conf nginx/nginx-ip-hash-https.conf
+   17  sed -i '/upstream backend_servers {/a\        ip_hash;' nginx/nginx-ip-hash-https.conf
+   18  cat nginx/nginx-ip-hash-https.conf~
+   19  cd ~/mini-projet-reverse-proxy
+   20  cp nginx/nginx-round-robin-https.conf nginx/nginx-ip-hash-https.conf
+   21  sed -i '/upstream backend_servers {/a\        ip_hash;' nginx/nginx-ip-hash-https.conf
+   22  cat nginx/nginx-ip-hash-https.conf
+   23  cp nginx/nginx-ip-hash-https.conf nginx/nginx.conf
+   24  docker compose exec nginx nginx -t
+   25  docker compose exec nginx nginx -s reload
+   26  for i in {1..10}; do     curl -k -s https://localhost:8443; done
+   27  docker compose logs --since=2m apache1 apache2
+   28  cp nginx/nginx-least-connections-backup.conf nginx/nginx.conf
+   29  docker compose exec nginx nginx -t
+   30  docker compose exec nginx nginx -s reload
+   31  nano nginx/nginx.conf
+   32  docker stop apache1
+   33  docker compose ps
+   34  for i in {1..5}; do     curl -k -I https://localhost:8443; done
+   35  docker start apache1
+   36  docker compose ps
+   37  curl -k -I https://localhost:8443
+   38  curl -I http://localhost:8080
+   39  openssl s_client -connect localhost:8443 -servername localhost </dev/null
+   40  docker compose ps
+   41  docker compose logs --tail=50
+   42  docker compose exec nginx nginx -t
+   43  cd ~/mini-projet-reverse-proxy
+   44  docker compose config
+   45  docker compose up -d
+   46  docker compose ps -a
+   47  cd ~/mini-projet-reverse-proxy
+   48  grep -A6 "upstream backend_servers" nginx/nginx.conf
+   49  curl -k -I https://localhost:8443
+   50  curl -I http://localhost:8080
+   51  docker exec apache1 cat /usr/local/apache2/htdocs/index.html
+   52  docker exec apache2 cat /usr/local/apache2/htdocs/index.html
+   53  for i in {1..10}; do     curl -sk https://localhost:8443;     echo; done
+   54  docker logs --tail 20 apache1
+   55  docker logs --tail 20 apache2
+   56  docker stop apache1
+   57  docker ps -a
+   58  for i in {1..5}; do     curl -sk https://localhost:8443;     echo; done
+   59  docker logs --tail 30 nginx-proxy
+   60  docker start apache1
+   61  docker compose ps
+   62  docker stop apache2
+   63  docker ps -a
+   64  for i in {1..5}; do     curl -sk https://localhost:8443;     echo; done
+   65  docker start apache2
+   66  docker start apache1
+   67  docker compose ps
+   68  docker compose config
+   69  docker exec nginx-proxy nginx -t
+   70  cd ~/mini-projet-reverse-proxy
+   71  docker compose ps
+   72  tree -L 3 ~/mini-projet-reverse-proxy
+   73  cd ~/mini-projet-reverse-proxy
+   74  git status
+   75  git diff --stat
+   76  git branch
+   77  git remote -v
+   78  git add nginx/nginx-ip-hash-https.conf
+   79  git status
+   80  git commit -m "Add IP Hash HTTPS load balancing configuration"
+   81  git push origin main
+   82  cd ~/mini-projet-reverse-proxy
+   83  tail -n 40 historique-commandes.txt
+   84  git status
+   85  git ls-files historique-commandes.txt
+   86  git --version
+   87  mkdir netlab-configs
+   88  cd netlab-configs
+   89  git init
+   90  git config user.name "Sihem Barghouda"
+   91  git config user.email "sihembarghouda93@gmail.com"
+   92  git status
+   93  git config --list
+   94  mkdir configs scripts
+   95  nano configs/router.conf
+   96  nano scripts/backup.sh
+   97  chmod +x scripts/backup.sh
+   98  [200~ls -R~
+   99  ls -R
+  100  git status
+  101  git add configs/router.conf scripts/backup.sh
+  102  git status
+  103  git commit -m "Initialisation des configurations réseau"
+  104  git log --oneline
+  105  echo "/ip dns set servers=8.8.8.8,1.1.1.1 allow-remote-requests=yes" >> configs/router.conf
+  106  cat configs/router.conf
+  107  git diff
+  108  git add configs/router.conf
+  109  git commit -m "Ajout de la configuration DNS"
+  110  git log --oneline
+  111  nano .gitignore
+  112  touch test.log
+  113  touch temp.tmp
+  114  touch .env
+  115  git status
+  116  git add .gitignore
+  117  git commit -m "Ajout du fichier gitignore"
+  118  git status --ignored
+  119  nano scripts/backup.sh
+  120  cat scripts/backup.sh
+  121  git add scripts/backup.sh
+  122  git commit -m "Amelioration du script de sauvegarde"
+  123  git log --oneline
+  124  git revert HEAD
+  125  git log --oneline
+  126  cat scripts/backup.sh
+  127  git status
+  128  git log --oneline --graph
+  129  find . -maxdepth 2 -type f -not -path './.git/*'
+  130  cat .gitignore
+  131  git status --ignored
+  132  git status
+  133  git rev-list --count HEAD
+  134  history > historique-commandes.txt
